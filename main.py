@@ -25,7 +25,6 @@ class WeatherApp(QWidget):
     ## Defining the user interface
     def initUI(self):
         self.setWindowTitle("Weather App")
-        #self.setWindowIcon(QIcon("weather_app_icon.png"))
         self.setWindowIcon(QIcon(os.path.join(os.path.dirname(__file__), "weather_app_icon.png")))
 
         vbox=QVBoxLayout()
